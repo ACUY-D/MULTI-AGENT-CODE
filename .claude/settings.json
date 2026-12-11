@@ -1,0 +1,17 @@
+{
+  "autoCompactWindow": 200000,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/agente-con-modelo.sh\"; [ -f \"$f\" ] && bash \"$f\" || exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
